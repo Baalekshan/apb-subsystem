@@ -1,0 +1,20 @@
+Time resolution is 1 ps
+[MONITOR] WRITE Addr=0000 Data=aaaa1111 Time=55000
+[DRIVER] WRITE Addr=0000 Data=aaaa1111
+[SCOREBOARD] WRITE Addr=0000 Data=aaaa1111
+[MONITOR] WRITE Addr=0004 Data=bbbb2222 Time=105000
+[DRIVER] WRITE Addr=0004 Data=bbbb2222
+[SCOREBOARD] WRITE Addr=0004 Data=bbbb2222
+[MONITOR] WRITE Addr=1000 Data=cccc3333 Time=155000
+[DRIVER] WRITE Addr=1000 Data=cccc3333
+[SCOREBOARD] WRITE Addr=1000 Data=cccc3333
+[MONITOR] READ  Addr=0000 Data=aaaa1111 Time=205000
+[DRIVER] READ Addr=0000 Data=aaaa1111
+[SCOREBOARD] READ PASS Addr=0000 Data=aaaa1111
+[MONITOR] READ  Addr=0004 Data=bbbb2222 Time=255000
+[DRIVER] READ Addr=0004 Data=bbbb2222
+[SCOREBOARD] READ PASS Addr=0004 Data=bbbb2222
+[MONITOR] READ  Addr=1000 Data=cccc3333 Time=305000
+[DRIVER] READ Addr=1000 Data=cccc3333
+[SCOREBOARD] READ PASS Addr=1000 Data=cccc3333
+$finish called at time : 415 ns : File "C:/Users/baale/apb_protocol/apb_protocol.srcs/sim_1/new/tb_apb_top.sv" Line 123
