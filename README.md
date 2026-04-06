@@ -8,6 +8,8 @@ This project implements a complete AMBA APB (Advanced Peripheral Bus) subsystem 
 
 The system consists of an APB master connected to multiple APB slaves through an address decoder. The decoder selects the appropriate slave based on the address range. Read data, ready, and error signals are multiplexed back to the master.
 
+![APB_architecture](https://github.com/user-attachments/assets/664f9710-6222-4684-9558-ad2d768bae4e)
+
 Architecture flow:
 APB Master → Address Decoder → APB Slaves (RAM, GPIO)
 Monitor → Scoreboard for verification
